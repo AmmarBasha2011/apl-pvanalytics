@@ -1,20 +1,20 @@
 {
-  "name": "pvanalytics",
-  "package": "pvanalytics",
-  "version": "1.0.0",
-  "title": "مكتبة pvanalytics — مكتبة pvanalytics للغة APL للغة APL",
-  "description": "مكتبة pvanalytics للغة APL. كلمات عربية للغة APL تلف حزمة pvanalytics.",
-  "entry": "pvanalytics_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pvanalytics"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pvanalytics"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pvanalytics"
+ "name": "pvanalytics",
+ "package": "pvanalytics",
+ "version": "1.0.0",
+ "title": "مكتبة pvanalytics للغة APL",
+ "description": "مكتبة pvanalytics للغة APL. كلمات عربية للغة APL تلف حزمة pvanalytics.",
+ "entry": "pvanalytics_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pvanalytics"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pvanalytics"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pvanalytics"
 }
