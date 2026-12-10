@@ -3,7 +3,7 @@
  "package": "pvanalytics",
  "version": "1.0.0",
  "title": "مكتبة pvanalytics للغة APL",
- "description": "مكتبة pvanalytics للغة APL. كلمات عربية للغة APL تلف حزمة pvanalytics.",
+ "description": "تحليل بيانات أنظمة الطاقة الشمسية بأسماء عربية: السماء الصافية والقصّ والاتجاه.",
  "entry": "pvanalytics_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
